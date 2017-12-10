@@ -1,1 +1,1 @@
-contacts: sample
+some text
